@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated local cache (not required for deployment)
+apollo_clean.pkl
+
+# OS/editor
+.DS_Store
+.vscode/
