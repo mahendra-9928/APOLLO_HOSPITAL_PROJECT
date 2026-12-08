@@ -1,9 +1,0 @@
-# Save this file as  .streamlit/config.toml  next to app.py
-# It switches Streamlit's own widgets (dropdowns, tables, alerts) to the dark theme.
-[theme]
-base = "dark"
-primaryColor = "#34C9B0"
-backgroundColor = "#08151E"
-secondaryBackgroundColor = "#0E2230"
-textColor = "#E6EEF3"
-font = "sans serif"
